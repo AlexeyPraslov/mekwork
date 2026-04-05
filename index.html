@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FÉЕРИЯ — агентство по организации мероприятий премиум-класса. Свадьбы, корпоративы, дни рождения и частные праздники.">
+  <title>FÉЕРИЯ — Организация мероприятий премиум-класса</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="scss/style.css">
+</head>
+<body>
+  <!-- Cinematic Film Grain -->
+  <div class="site-noise"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">FÉЕР<span>ИЯ</span></a>
+
+      <nav class="header__nav" id="nav">
+        <ul class="header__nav-list">
+          <li><a href="#hero" class="header__nav-link is-active">Главная</a></li>
+          <li><a href="#about" class="header__nav-link">О нас</a></li>
+          <li><a href="#services" class="header__nav-link">Услуги</a></li>
+          <li><a href="#gallery" class="header__nav-link">Портфолио</a></li>
+          <li><a href="#reviews" class="header__nav-link">Отзывы</a></li>
+          <li><a href="#contact" class="header__nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" data-parallax="0.15">
+      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1920&q=80" alt="Роскошный банкетный зал">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__grain"></div>
+
+    <div class="hero__content">
+      <span class="hero__label">Агентство премиум-мероприятий</span>
+      <h1 class="hero__title">
+        <span class="word">Создаём</span> <span class="word"><em>незабываемые</em></span> <span class="word">события</span>
+      </h1>
+      <div class="hero__divider"></div>
+      <p class="hero__subtitle">Каждое мероприятие — это уникальная история, наполненная эмоциями, красотой и безупречным исполнением</p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary">Обсудить проект</a>
+        <a href="#gallery" class="btn btn--outline">Смотреть портфолио</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-hint-line"></div>
+    </div>
+
+    <div class="hero__decor hero__decor--circle"></div>
+    <div class="hero__decor hero__decor--dots"></div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="about section section--cream" id="about">
+    <div class="about__inner">
+      <div class="about__visual" data-reveal="left">
+        <div class="about__image-main">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800&q=80" alt="Оформление мероприятия">
+        </div>
+        <div class="about__image-float">
+          <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=400&q=80" alt="Детали декора">
+        </div>
+        <div class="about__image-decor"></div>
+        <div class="about__image-badge">
+          <span class="stats__number" data-target="8" data-suffix="+">0</span>
+          <small>лет опыта</small>
+        </div>
+      </div>
+
+      <div class="about__content" data-reveal="right">
+        <span class="about__label">Почему именно мы</span>
+        <h2 class="about__title">Искусство создавать <span>эмоции</span></h2>
+        <p class="about__text">
+          FÉЕРИЯ — это не просто агентство. Это команда перфекционистов, которая превращает ваше видение в реальность. За 8 лет мы организовали более 350 мероприятий — от камерных ужинов на 20 персон до масштабных свадеб на 500 гостей.
+        </p>
+
+        <div class="about__highlight">
+          «Мы не копируем тренды — мы создаём события, которые сами становятся трендами»
+        </div>
+
+        <div class="about__mini-stats">
+          <div class="about__mini-stat">
+            <div class="about__mini-stat-number"><span class="stats__number" data-target="350" data-suffix="+">0</span></div>
+            <div class="about__mini-stat-label">Мероприятий</div>
+          </div>
+          <div class="about__mini-stat">
+            <div class="about__mini-stat-number"><span class="stats__number" data-target="98" data-suffix="%">0</span></div>
+            <div class="about__mini-stat-label">Рекомендуют</div>
+          </div>
+          <div class="about__mini-stat">
+            <div class="about__mini-stat-number"><span class="stats__number" data-target="25" data-suffix="+">0</span></div>
+            <div class="about__mini-stat-label">В команде</div>
+          </div>
+        </div>
+
+        <div class="about__actions">
+          <a href="#contact" class="btn btn--primary">Обсудить проект</a>
+          <div class="about__signature">
+            <div class="about__signature-avatar">АС</div>
+            <div class="about__signature-info">
+              <div class="about__signature-name">Алина Сергеева</div>
+              <div class="about__signature-role">Основатель FÉЕРИЯ</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SERVICES ====== -->
+  <section class="services section" id="services">
+    <div class="services__header">
+      <span class="section__label">Что мы делаем</span>
+      <h2 class="section__title">Наши услуги</h2>
+      <p class="section__subtitle">Мы специализируемся на организации мероприятий любого масштаба — от камерных ужинов до грандиозных торжеств</p>
+    </div>
+
+    <div class="services__scroll-wrapper" data-reveal>
+      <div class="services__scroll">
+        <!-- Card 1 — Свадьбы -->
+        <div class="services__card">
+          <div class="services__card-image">
+            <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Свадьбы">
+          </div>
+          <div class="services__card-overlay"></div>
+          <div class="services__card-content">
+            <span class="services__card-icon">💍</span>
+            <h3 class="services__card-title">Свадьбы</h3>
+            <p class="services__card-text">Романтичные, элегантные, незабываемые. Создадим свадьбу вашей мечты с учётом каждой мелочи.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 — Корпоративы -->
+        <div class="services__card">
+          <div class="services__card-image">
+            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&q=80" alt="Корпоративы">
+          </div>
+          <div class="services__card-overlay"></div>
+          <div class="services__card-content">
+            <span class="services__card-icon">🏢</span>
+            <h3 class="services__card-title">Корпоративы</h3>
+            <p class="services__card-text">Конференции, тимбилдинги, гала-ужины. Поможем укрепить корпоративную культуру через события.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 — Дни рождения -->
+        <div class="services__card">
+          <div class="services__card-image">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80" alt="Дни рождения">
+          </div>
+          <div class="services__card-overlay"></div>
+          <div class="services__card-content">
+            <span class="services__card-icon">🎂</span>
+            <h3 class="services__card-title">Дни рождения</h3>
+            <p class="services__card-text">Яркие, стильные праздники для взрослых и детей. Каждый именинник заслуживает особенного дня.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PORTFOLIO ====== -->
+  <section class="gallery section section--cream" id="gallery">
+    <div class="gallery__header" data-reveal>
+      <span class="section__label">Портфолио</span>
+      <h2 class="section__title">Избранные проекты</h2>
+      <p class="section__subtitle">Каждое мероприятие — это отдельная вселенная, созданная специально для вас</p>
+    </div>
+
+    <div class="gallery__filters" data-reveal>
+      <button class="gallery__filter-btn is-active" data-filter="all">Все</button>
+      <button class="gallery__filter-btn" data-filter="weddings">Свадьбы</button>
+      <button class="gallery__filter-btn" data-filter="corporate">Корпоративы</button>
+      <button class="gallery__filter-btn" data-filter="birthday">Праздники</button>
+    </div>
+
+    <!-- Weddings -->
+    <div class="gallery__category" data-category="weddings">
+      <div class="gallery__category-label" data-reveal>
+        <span class="gallery__category-label-text">Свадьбы</span>
+        <span class="gallery__category-label-count">6 проектов</span>
+      </div>
+
+      <!-- Featured hero project -->
+      <div class="gallery__showcase gallery__showcase--featured">
+        <div class="gallery__project gallery__project--featured" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1400&q=80" alt="Свадьба в саду">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Свадьба мечты</span>
+            <h3 class="gallery__project-title">Сад Эдема</h3>
+            <p class="gallery__project-desc">Романтическая церемония на 120 гостей в загородной резиденции. Живые цветочные арки, струнный квартет, авторское меню от шеф-повара с двумя звёздами Мишлен.</p>
+            <span class="gallery__project-cta">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Split layout -->
+      <div class="gallery__showcase gallery__showcase--split">
+        <div class="gallery__project gallery__project--tall" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1460978812857-470ed1c77af0?w=800&q=80" alt="Свадебный торт">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Детали</span>
+            <h3 class="gallery__project-title">L'Art du Gâteau</h3>
+            <p class="gallery__project-desc">Пятиярусный торт от кондитера Пьера Эрме. Каждый ярус — уникальный вкус и текстура.</p>
+            <span class="gallery__project-cta">Смотреть <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--tall" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80" alt="Флористика">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Флористика</span>
+            <h3 class="gallery__project-title">Jardin Blanc</h3>
+            <p class="gallery__project-desc">2000 белых пионов, 800 роз и ручная работа команды из 12 флористов на протяжении 3 дней.</p>
+            <span class="gallery__project-cta">Смотреть <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trio layout -->
+      <div class="gallery__showcase gallery__showcase--trio">
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=600&q=80" alt="Вечерняя церемония">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Церемония</span>
+            <h3 class="gallery__project-title">Golden Hour</h3>
+            <p class="gallery__project-desc">Магия заката и тысячи свечей</p>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Банкет">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Банкет</span>
+            <h3 class="gallery__project-title">Le Dîner</h3>
+            <p class="gallery__project-desc">Изысканная сервировка на 200 персон</p>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?w=600&q=80" alt="Арка">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Декор</span>
+            <h3 class="gallery__project-title">L'Arche</h3>
+            <p class="gallery__project-desc">Минималистичная элегантность</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Corporate -->
+    <div class="gallery__category" data-category="corporate">
+      <div class="gallery__category-label" data-reveal>
+        <span class="gallery__category-label-text">Корпоративные мероприятия</span>
+        <span class="gallery__category-label-count">4 проекта</span>
+      </div>
+
+      <div class="gallery__showcase gallery__showcase--reverse">
+        <div class="gallery__project gallery__project--tall" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&q=80" alt="Гала-ужин">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Гала-вечер</span>
+            <h3 class="gallery__project-title">Black Tie Soirée</h3>
+            <p class="gallery__project-desc">Торжественный ужин для 300 топ-менеджеров. Живой джаз, премиальный кейтеринг и шоу-программа.</p>
+            <span class="gallery__project-cta">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--tall" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=800&q=80" alt="Конференция">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Конференция</span>
+            <h3 class="gallery__project-title">Tech Summit 2025</h3>
+            <p class="gallery__project-desc">Международный форум на 500 участников. Технологичная сцена, LED-панорама и синхронный перевод.</p>
+            <span class="gallery__project-cta">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery__showcase gallery__showcase--split">
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80" alt="Презентация">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Запуск продукта</span>
+            <h3 class="gallery__project-title">Product Launch</h3>
+            <p class="gallery__project-desc">Премьера нового бренда с иммерсивным шоу</p>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80" alt="Тимбилдинг">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Тимбилдинг</span>
+            <h3 class="gallery__project-title">Team Spirit</h3>
+            <p class="gallery__project-desc">Корпоративный отдых на загородной вилле</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Birthday -->
+    <div class="gallery__category" data-category="birthday">
+      <div class="gallery__category-label" data-reveal>
+        <span class="gallery__category-label-text">Праздники</span>
+        <span class="gallery__category-label-count">4 проекта</span>
+      </div>
+
+      <div class="gallery__showcase gallery__showcase--featured" data-reveal="scale">
+        <div class="gallery__project gallery__project--featured">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1400&q=80" alt="Gatsby вечеринка">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Тематическая вечеринка</span>
+            <h3 class="gallery__project-title">The Great Gatsby</h3>
+            <p class="gallery__project-desc">Вечеринка в стиле «Великого Гэтсби» на 150 гостей. Живой оркестр, танцевальное шоу, фейерверк и коктейли эпохи сухого закона.</p>
+            <span class="gallery__project-cta">Подробнее <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery__showcase gallery__showcase--trio">
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80" alt="Юбилей">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Юбилей</span>
+            <h3 class="gallery__project-title">Golden Age</h3>
+            <p class="gallery__project-desc">Элегантный вечер в золотых тонах</p>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1464349153459-f0199f05f3b3?w=600&q=80" alt="Детский праздник">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Детский праздник</span>
+            <h3 class="gallery__project-title">Wonderland</h3>
+            <p class="gallery__project-desc">Волшебный мир фантазий</p>
+          </div>
+        </div>
+        <div class="gallery__project gallery__project--medium" data-reveal="curtain">
+          <div class="gallery__project-image">
+            <img src="https://images.unsplash.com/photo-1504196606672-aef5c9cefc92?w=600&q=80" alt="Выпускной">
+          </div>
+          <div class="gallery__project-overlay"></div>
+          <div class="gallery__project-content">
+            <span class="gallery__project-label">Выпускной</span>
+            <h3 class="gallery__project-title">New Horizons</h3>
+            <p class="gallery__project-desc">Яркое начало нового пути</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PARALLAX DIVIDER ====== -->
+  <div class="parallax-divider">
+    <div class="parallax-divider__bg" data-parallax="0.2">
+      <img src="https://images.unsplash.com/photo-1490750967868-88aa4f44baee?w=1920&q=80" alt="Цветы">
+    </div>
+    <div class="parallax-divider__overlay"></div>
+    <div class="parallax-divider__content" data-reveal>
+      <blockquote class="parallax-divider__quote">
+        Настоящее волшебство — это когда каждая деталь рассказывает вашу историю
+      </blockquote>
+      <cite class="parallax-divider__author">— Команда FÉЕРИЯ</cite>
+    </div>
+  </div>
+
+  <!-- ====== STATS ====== -->
+  <section class="stats section" id="stats">
+    <div class="stats__inner">
+      <div class="stats__header" data-reveal>
+        <span class="stats__label">Цифры говорят сами за себя</span>
+        <h2 class="stats__title">Наши достижения</h2>
+      </div>
+
+      <div class="stats__grid">
+        <div class="stats__item" data-reveal>
+          <div class="stats__number" data-target="350" data-suffix="+">0</div>
+          <div class="stats__label-text">Мероприятий проведено</div>
+        </div>
+        <div class="stats__item" data-reveal>
+          <div class="stats__number" data-target="8" data-suffix=" лет">0</div>
+          <div class="stats__label-text">Опыта работы</div>
+        </div>
+        <div class="stats__item" data-reveal>
+          <div class="stats__number" data-target="98" data-suffix="%">0</div>
+          <div class="stats__label-text">Довольных клиентов</div>
+        </div>
+        <div class="stats__item" data-reveal>
+          <div class="stats__number" data-target="25" data-suffix="+">0</div>
+          <div class="stats__label-text">Человек в команде</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== REVIEWS ====== -->
+  <section class="reviews section section--cream" id="reviews">
+    <div class="reviews__header" data-reveal>
+      <span class="section__label">Отзывы</span>
+      <h2 class="section__title">Что говорят наши клиенты</h2>
+      <p class="section__subtitle">Каждый отзыв — это подтверждение того, что мы делаем своё дело с любовью</p>
+    </div>
+
+    <div class="reviews__carousel">
+      <div class="reviews__track">
+        <!-- Slide 1 -->
+        <div class="reviews__slide">
+          <div class="reviews__card">
+            <span class="reviews__card-quote-icon">"</span>
+            <div class="reviews__card-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="reviews__card-text">Наша свадьба была абсолютной сказкой! Команда FÉЕРИЯ продумала всё до мелочей. Гости до сих пор вспоминают тот вечер!</p>
+            <div class="reviews__card-author">
+              <div class="reviews__card-avatar reviews__card-avatar--1">АК</div>
+              <div>
+                <div class="reviews__card-name">Анастасия и Кирилл</div>
+                <div class="reviews__card-event">Свадьба, июнь 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="reviews__slide">
+          <div class="reviews__card">
+            <span class="reviews__card-quote-icon">"</span>
+            <div class="reviews__card-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="reviews__card-text">Организовали корпоративный юбилей компании на 200 человек. Всё было на высшем уровне — от декора до развлекательной программы. Рекомендуем!</p>
+            <div class="reviews__card-author">
+              <div class="reviews__card-avatar reviews__card-avatar--2">МД</div>
+              <div>
+                <div class="reviews__card-name">Мария Дроздова</div>
+                <div class="reviews__card-event">Корпоратив, декабрь 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="reviews__slide">
+          <div class="reviews__card">
+            <span class="reviews__card-quote-icon">"</span>
+            <div class="reviews__card-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="reviews__card-text">Заказывали организацию дня рождения дочери — получилась настоящая сказка! Дети были в восторге, а мы смогли просто наслаждаться праздником.</p>
+            <div class="reviews__card-author">
+              <div class="reviews__card-avatar reviews__card-avatar--3">ЕЛ</div>
+              <div>
+                <div class="reviews__card-name">Елена Литвинова</div>
+                <div class="reviews__card-event">День рождения, март 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="reviews__slide">
+          <div class="reviews__card">
+            <span class="reviews__card-quote-icon">"</span>
+            <div class="reviews__card-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="reviews__card-text">Второй раз обращаемся в FÉЕРИЯ и снова в полном восторге. Это команда, которой можно доверить самое важное событие. Профессионалы с большой буквы!</p>
+            <div class="reviews__card-author">
+              <div class="reviews__card-avatar reviews__card-avatar--4">ИС</div>
+              <div>
+                <div class="reviews__card-name">Игорь Соколов</div>
+                <div class="reviews__card-event">Свадьба, сентябрь 2025</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="reviews__slide">
+          <div class="reviews__card">
+            <span class="reviews__card-quote-icon">"</span>
+            <div class="reviews__card-stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="reviews__card-text">Провели шикарный новогодний корпоратив для всей компании. Тематика, декор, шоу-программа — всё было идеально. Коллеги до сих пор обсуждают!</p>
+            <div class="reviews__card-author">
+              <div class="reviews__card-avatar reviews__card-avatar--5">ОВ</div>
+              <div>
+                <div class="reviews__card-name">Ольга Васильева</div>
+                <div class="reviews__card-event">Корпоратив, январь 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews__nav">
+      <button class="reviews__nav-btn reviews__nav-btn--prev" aria-label="Предыдущий отзыв">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="reviews__dots">
+        <button class="reviews__dot is-active" aria-label="Слайд 1"></button>
+        <button class="reviews__dot" aria-label="Слайд 2"></button>
+        <button class="reviews__dot" aria-label="Слайд 3"></button>
+      </div>
+      <button class="reviews__nav-btn reviews__nav-btn--next" aria-label="Следующий отзыв">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ====== CTA ====== -->
+  <section class="cta section" id="contact">
+    <div class="cta__decor cta__decor--1"></div>
+    <div class="cta__decor cta__decor--2"></div>
+
+    <div class="cta__inner" data-reveal>
+      <span class="cta__label">Начнём вместе</span>
+      <h2 class="cta__title">Готовы создать <span>ваше</span> событие?</h2>
+      <p class="cta__subtitle">Оставьте заявку, и мы свяжемся с вами в течение 2 часов для бесплатной консультации</p>
+
+      <div class="cta__actions">
+        <a href="tel:+79001234567" class="btn btn--primary">Позвонить нам</a>
+        <a href="https://wa.me/79001234567" class="btn btn--outline" target="_blank">Написать в WhatsApp</a>
+      </div>
+
+      <div class="cta__contacts">
+        <div class="cta__contact">
+          <div class="cta__contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div class="cta__contact-info">
+            <div class="cta__contact-label">Телефон</div>
+            <div class="cta__contact-value">+7 (900) 123-45-67</div>
+          </div>
+        </div>
+
+        <div class="cta__contact">
+          <div class="cta__contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="cta__contact-info">
+            <div class="cta__contact-label">Email</div>
+            <div class="cta__contact-value">hello@feeria.ru</div>
+          </div>
+        </div>
+
+        <div class="cta__contact">
+          <div class="cta__contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="cta__contact-info">
+            <div class="cta__contact-label">Адрес</div>
+            <div class="cta__contact-value">Москва, ул. Тверская, 12</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" id="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">FÉЕР<span>ИЯ</span></div>
+          <p class="footer__brand-text">Мы создаём мероприятия, которые становятся главными событиями в жизни наших клиентов. Каждый проект — произведение искусства.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Telegram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="VKontakte">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M21.579 6.855c.14-.465 0-.806-.662-.806h-2.193c-.558 0-.813.295-.953.619 0 0-1.115 2.719-2.695 4.482-.51.513-.743.675-1.021.675-.14 0-.344-.162-.344-.627V6.855c0-.558-.161-.806-.626-.806H9.642c-.348 0-.558.258-.558.504 0 .528.79.65.871 2.138v3.228c0 .707-.128.836-.406.836-.743 0-2.551-2.729-3.624-5.853-.21-.607-.42-.852-.98-.852H2.752c-.627 0-.752.295-.752.619 0 .582.743 3.462 3.461 7.271 1.812 2.601 4.363 4.011 6.687 4.011 1.393 0 1.565-.313 1.565-.853v-1.966c0-.627.132-.752.574-.752.325 0 .883.163 2.183 1.417 1.486 1.486 1.732 2.153 2.568 2.153h2.193c.627 0 .94-.313.759-.932-.198-.615-.907-1.51-1.849-2.569-.51-.603-1.277-1.253-1.51-1.579-.325-.418-.232-.603 0-.975 0 0 2.672-3.761 2.95-5.04z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Услуги</h4>
+          <ul class="footer__links">
+            <li><a href="#services" class="footer__link">Свадьбы</a></li>
+            <li><a href="#services" class="footer__link">Корпоративы</a></li>
+            <li><a href="#services" class="footer__link">Дни рождения</a></li>
+            <li><a href="#services" class="footer__link">Частные события</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Компания</h4>
+          <ul class="footer__links">
+            <li><a href="#about" class="footer__link">О нас</a></li>
+            <li><a href="#gallery" class="footer__link">Портфолио</a></li>
+            <li><a href="#reviews" class="footer__link">Отзывы</a></li>
+            <li><a href="#contact" class="footer__link">Контакты</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+79001234567" class="footer__link">+7 (900) 123-45-67</a></li>
+            <li><a href="mailto:hello@feeria.ru" class="footer__link">hello@feeria.ru</a></li>
+            <li><span class="footer__link">Москва, ул. Тверская, 12</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 FÉЕРИЯ. Все права защищены.</p>
+        <div class="footer__bottom-links">
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Договор оферты</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== LIGHTBOX ====== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Предыдущее фото">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+    <div class="lightbox__image-wrapper">
+      <img class="lightbox__image" src="" alt="Фото из галереи">
+    </div>
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Следующее фото">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <div class="lightbox__counter"></div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

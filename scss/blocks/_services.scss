@@ -1,0 +1,99 @@
+.services {
+  overflow: hidden;
+
+  &__header {
+    @include container;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  &__scroll-wrapper {
+    position: relative;
+    padding: 0 0 2rem;
+    @include min($bp-xl) { @include container; padding: 0; }
+  }
+
+  &__scroll {
+    @include horizontal-scroll;
+    padding-left: calc((100vw - #{$container-max}) / 2 + #{$container-padding});
+    padding-right: 2rem;
+    gap: 1.5rem;
+
+    @include max($bp-xl) { padding-left: $container-padding; }
+    @include min($bp-xl) {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      overflow: visible;
+      padding: 0;
+    }
+  }
+
+  &__card {
+    width: 340px;
+    min-height: 420px;
+    border-radius: $radius-lg;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+
+    @include min($bp-xl) { width: 100%; }
+
+    &-image {
+      position: absolute;
+      inset: 0;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform $transition-slow;
+      }
+    }
+
+    &-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 30%, rgba(0, 0, 0, 0.7) 100%);
+      transition: background $transition-base;
+    }
+
+    &-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 2rem;
+      z-index: 2;
+      transform: translateY(20px);
+      transition: transform $transition-smooth;
+    }
+
+    &-icon { font-size: 2rem; margin-bottom: 0.75rem; display: block; }
+
+    &-title {
+      font-family: $font-heading;
+      font-size: $fs-xl;
+      font-weight: $fw-semibold;
+      color: $text-white;
+      margin-bottom: 0.5rem;
+    }
+
+    &-text {
+      font-size: $fs-sm;
+      color: rgba(255, 255, 255, 0.8);
+      line-height: $lh-normal;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all $transition-smooth;
+    }
+
+    &:hover {
+      .services__card-image img { transform: scale(1.08); }
+      .services__card-overlay {
+        background: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.8) 100%);
+      }
+      .services__card-content { transform: translateY(0); }
+      .services__card-text { opacity: 1; transform: translateY(0); }
+    }
+  }
+}

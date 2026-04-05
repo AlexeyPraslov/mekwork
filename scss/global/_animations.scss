@@ -1,0 +1,158 @@
+// ========================
+// PREMIUM REVEAL ANIMATIONS
+// ========================
+
+// Clip-path text reveal (like Moooi)
+@keyframes clipRevealUp {
+  from {
+    clip-path: inset(100% 0 0 0);
+    transform: translateY(30px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes clipRevealDown {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(-20px);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes clipRevealLeft {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+@keyframes clipRevealRight {
+  from { clip-path: inset(0 0 0 100%); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+// Smooth fade variants
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+// Intersection Observer Reveal Base
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform, clip-path;
+
+  &.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  // Directional Modifiers
+  &[data-reveal="left"] { transform: translateX(-40px); }
+  &[data-reveal="right"] { transform: translateX(40px); }
+  
+  // Scale Reveal
+  &[data-reveal="scale"] {
+    transform: translateY(40px) scale(0.95);
+    &.is-visible {
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  // Luxury Parallax Scale Reveal (Safer and 100% reliable)
+  &[data-reveal="curtain"] {
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+    transition: opacity 1.4s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 1.4s cubic-bezier(0.16, 1, 0.3, 1);
+    
+    &.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+// Zoom-in background
+@keyframes slowZoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.12); }
+}
+
+// Floating elements
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+// Scroll indicator
+@keyframes scrollLine {
+  0% { top: -100%; }
+  100% { top: 100%; }
+}
+
+// Line draw
+@keyframes drawLine {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+// Counter reveal
+@keyframes countUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+// Image shimmer
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+// Parallax subtle rotate
+@keyframes subtleRotate {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(1deg); }
+}
+
+// Stagger delay classes
+@for $i from 1 through 10 {
+  .stagger-#{$i} { transition-delay: #{$i * 0.1}s; }
+}
+
+// Reveal-on-scroll delay classes
+@for $i from 1 through 6 {
+  [data-reveal-delay="#{$i}"] {
+    transition-delay: #{$i * 0.15}s !important;
+  }
+}

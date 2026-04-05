@@ -1,0 +1,92 @@
+.cta {
+  text-align: center;
+  background: linear-gradient(180deg, $bg-primary, $bg-secondary);
+  position: relative;
+  overflow: hidden;
+
+  &__decor {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 1px solid rgba($accent, 0.1);
+    pointer-events: none;
+
+    &--1 { top: -200px; left: -100px; }
+    &--2 { bottom: -200px; right: -100px; }
+  }
+
+  &__inner {
+    @include container;
+    position: relative;
+    z-index: 1;
+  }
+
+  &__label {
+    @include label-style;
+    margin-bottom: 1rem;
+  }
+
+  &__title {
+    font-family: $font-heading;
+    font-size: clamp(2rem, 4.5vw, 3.5rem);
+    font-weight: $fw-semibold;
+    line-height: $lh-tight;
+    color: $text-primary;
+    margin-bottom: 1rem;
+    span { color: $accent; font-style: italic; }
+  }
+
+  &__subtitle {
+    font-size: $fs-lg;
+    color: $text-secondary;
+    max-width: 550px;
+    margin: 0 auto 2.5rem;
+    line-height: $lh-normal;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    @include max($bp-sm) { flex-direction: column; }
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+
+  &__contact {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    &-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1.5px solid $border-color;
+      @include flex-center;
+      svg { width: 18px; height: 18px; color: $accent; }
+    }
+    &-info {
+      text-align: left;
+    }
+    &-label {
+      font-size: $fs-xs;
+      color: $text-muted;
+      text-transform: uppercase;
+      letter-spacing: $ls-wide;
+    }
+    &-value {
+      font-weight: $fw-semibold;
+      color: $text-primary;
+      font-size: $fs-base;
+    }
+  }
+}

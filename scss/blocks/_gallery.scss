@@ -1,0 +1,325 @@
+// ========================
+// PORTFOLIO — Luxury Editorial Style
+// ========================
+
+.gallery {
+  &__header {
+    @include container;
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+
+  &__filters {
+    @include container;
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-bottom: 4rem;
+  }
+
+  &__filter-btn {
+    padding: 0.75rem 2rem;
+    font-family: $font-body;
+    font-size: $fs-xs;
+    font-weight: $fw-semibold;
+    letter-spacing: $ls-widest;
+    text-transform: uppercase;
+    color: $text-muted;
+    border-radius: 0;
+    border: none;
+    border-bottom: 2px solid transparent;
+    transition: all $transition-base;
+    cursor: pointer;
+    background: transparent;
+
+    &:hover { color: $text-primary; }
+    &.is-active {
+      color: $text-primary;
+      border-bottom-color: $accent;
+    }
+  }
+
+  &__category {
+    margin-bottom: 6rem;
+    &:last-child { margin-bottom: 0; }
+  }
+
+  &__category-label {
+    @include container;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+
+    &::before {
+      content: '';
+      width: 50px;
+      height: 1px;
+      background: $accent;
+    }
+
+    &-text {
+      font-family: $font-body;
+      font-size: $fs-xs;
+      font-weight: $fw-semibold;
+      letter-spacing: $ls-widest;
+      text-transform: uppercase;
+      color: $accent;
+    }
+
+    &-count {
+      font-family: $font-body;
+      font-size: $fs-xs;
+      color: $text-muted;
+      margin-left: auto;
+    }
+  }
+
+  // Editorial showcase grid
+  &__showcase {
+    @include container;
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 2rem;
+
+    // Different layout patterns
+    &--split {
+      grid-template-columns: 1.2fr 0.8fr;
+      @include max($bp-md) { grid-template-columns: 1fr; }
+    }
+
+    &--reverse {
+      grid-template-columns: 0.8fr 1.2fr;
+      @include max($bp-md) { grid-template-columns: 1fr; }
+    }
+
+    &--trio {
+      grid-template-columns: repeat(3, 1fr);
+      @include max($bp-md) { grid-template-columns: 1fr; }
+    }
+
+    &--featured {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  // Individual project card
+  &__project {
+    position: relative;
+    border-radius: $radius-lg;
+    overflow: hidden;
+    cursor: pointer;
+    background: $bg-dark;
+
+    &--tall { min-height: 600px; @include max($bp-md) { min-height: 400px; } }
+    &--medium { min-height: 450px; @include max($bp-md) { min-height: 350px; } }
+    &--featured {
+      min-height: 70vh;
+      @include max($bp-md) { min-height: 50vh; }
+    }
+
+    &-image {
+      position: absolute;
+      inset: 0;
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1),
+                    filter 0.8s ease;
+      }
+    }
+
+    &-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        transparent 30%,
+        rgba(0, 0, 0, 0.3) 60%,
+        rgba(0, 0, 0, 0.75) 100%
+      );
+      transition: background 0.6s ease;
+    }
+
+    &-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 3rem;
+      z-index: 2;
+      transform: translateY(15px);
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      @include max($bp-sm) { padding: 2rem; }
+    }
+
+    &-label {
+      font-family: $font-body;
+      font-size: $fs-xs;
+      font-weight: $fw-semibold;
+      letter-spacing: $ls-widest;
+      text-transform: uppercase;
+      color: $accent-light;
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      &::before {
+        content: '';
+        width: 20px;
+        height: 1px;
+        background: $accent;
+        transition: width 0.4s ease;
+      }
+    }
+
+    &-title {
+      font-family: $font-heading;
+      font-size: clamp(1.5rem, 3vw, 2.25rem);
+      font-weight: $fw-semibold;
+      color: $text-white;
+      line-height: $lh-tight;
+      margin-bottom: 0.75rem;
+    }
+
+    &-desc {
+      font-size: $fs-sm;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: $lh-normal;
+      max-width: 450px;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.1s;
+    }
+
+    &-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 1.25rem;
+      font-size: $fs-xs;
+      font-weight: $fw-semibold;
+      letter-spacing: $ls-wide;
+      text-transform: uppercase;
+      color: $accent-light;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
+
+      svg {
+        width: 16px;
+        height: 16px;
+        transition: transform 0.3s ease;
+      }
+    }
+
+    // Hover state
+    &:hover {
+      .gallery__project-image img {
+        transform: scale(1.06);
+      }
+      .gallery__project-overlay {
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.1) 20%,
+          rgba(0, 0, 0, 0.5) 60%,
+          rgba(0, 0, 0, 0.85) 100%
+        );
+      }
+      .gallery__project-content { transform: translateY(0); }
+      .gallery__project-desc { opacity: 1; transform: translateY(0); }
+      .gallery__project-cta {
+        opacity: 1;
+        transform: translateY(0);
+        &:hover svg { transform: translateX(4px); }
+      }
+      .gallery__project-label::before { width: 40px; }
+    }
+  }
+}
+
+// Lightbox Popup
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: $z-lightbox;
+  background: rgba(0, 0, 0, 0.95);
+  backdrop-filter: blur(20px);
+  @include flex-center;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    .lightbox__image { transform: scale(1); }
+  }
+
+  &__image-wrapper {
+    position: relative;
+    max-width: 90vw;
+    max-height: 85vh;
+    @include flex-center;
+  }
+
+  &__image {
+    max-width: 100%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: $radius-sm;
+    transform: scale(0.92);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  &__close {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    @include flex-center;
+    cursor: pointer;
+    transition: all $transition-base;
+    z-index: 3;
+    svg { width: 22px; height: 22px; color: rgba(255, 255, 255, 0.7); }
+    &:hover {
+      background: rgba(255, 255, 255, 0.12);
+      transform: rotate(90deg);
+    }
+  }
+
+  &__nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    @include flex-center;
+    cursor: pointer;
+    transition: all $transition-base;
+    z-index: 3;
+    svg { width: 18px; height: 18px; color: rgba(255, 255, 255, 0.7); }
+    &:hover { background: rgba(255, 255, 255, 0.12); }
+    &--prev { left: 1.5rem; }
+    &--next { right: 1.5rem; }
+  }
+
+  &__counter {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: $fs-xs;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: $ls-widest;
+    font-weight: $fw-medium;
+  }
+}

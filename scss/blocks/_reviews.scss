@@ -1,0 +1,152 @@
+.reviews {
+  &__header {
+    @include container;
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+
+  &__carousel {
+    @include container;
+    position: relative;
+    overflow: hidden;
+  }
+
+  &__track {
+    display: flex;
+    transition: transform $transition-smooth;
+  }
+
+  &__slide {
+    min-width: 100%;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: center;
+
+    @include min($bp-lg) {
+      min-width: 50%;
+    }
+  }
+
+  &__card {
+    background: $text-white;
+    border-radius: $radius-lg;
+    padding: 2.5rem;
+    box-shadow: $shadow-md;
+    max-width: 560px;
+    width: 100%;
+    position: relative;
+    transition: box-shadow $transition-base;
+
+    &:hover { box-shadow: $shadow-lg; }
+
+    &-quote-icon {
+      font-family: $font-heading;
+      font-size: 4rem;
+      color: rgba($accent, 0.2);
+      line-height: 1;
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+    }
+
+    &-stars {
+      display: flex;
+      gap: 0.25rem;
+      margin-bottom: 1.25rem;
+      svg {
+        width: 18px;
+        height: 18px;
+        fill: $accent;
+      }
+    }
+
+    &-text {
+      font-size: $fs-md;
+      line-height: $lh-relaxed;
+      color: $text-secondary;
+      font-style: italic;
+      margin-bottom: 1.5rem;
+    }
+
+    &-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    &-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      @include flex-center;
+      font-family: $font-heading;
+      font-size: $fs-lg;
+      font-weight: $fw-bold;
+      color: $text-white;
+      flex-shrink: 0;
+
+      &--1 { background: linear-gradient(135deg, $accent, $accent-dark); }
+      &--2 { background: linear-gradient(135deg, $rose, #a06060); }
+      &--3 { background: linear-gradient(135deg, #7ba89d, #5a8a7e); }
+      &--4 { background: linear-gradient(135deg, #8b7dc4, #6b5da4); }
+      &--5 { background: linear-gradient(135deg, #c49a7b, #a07a5b); }
+    }
+
+    &-name {
+      font-weight: $fw-semibold;
+      font-size: $fs-base;
+      color: $text-primary;
+    }
+
+    &-event {
+      font-size: $fs-sm;
+      color: $text-muted;
+    }
+  }
+
+  &__nav {
+    @include container;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2.5rem;
+  }
+
+  &__nav-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1.5px solid $border-color;
+    @include flex-center;
+    cursor: pointer;
+    transition: all $transition-base;
+    background: transparent;
+    svg { width: 18px; height: 18px; color: $text-secondary; }
+    &:hover {
+      border-color: $accent;
+      background: $accent;
+      svg { color: white; }
+    }
+  }
+
+  &__dots {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  &__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: $border-color;
+    cursor: pointer;
+    transition: all $transition-base;
+    border: none;
+    &.is-active {
+      background: $accent;
+      width: 24px;
+      border-radius: $radius-full;
+    }
+  }
+}
